@@ -1,0 +1,64 @@
+/*home*/
+
+
+@media(max-width:768px){
+    
+    .hero-section{
+        flex-direction: column;
+        text-align: center;
+
+    }
+    .hero-image,.hero-text{
+        width:100%;
+
+    }
+     .wow{
+        height:auto;
+        margin-top: 20px;
+        object-fit: contain;
+
+    }
+    .featured-cars{
+        flex-direction: column;
+
+    }
+    .featured-card{
+
+        width:100%;
+    }
+  
+}                         
+@media(max-width:768px){
+    header{
+        flex-direction:column;
+        align-items:center;
+       width: auto;
+       
+
+    }
+    .menu ul{
+        justify-content:center;
+        flex-wrap: wrap;
+       
+    }
+}
+/* cars  */
+@media(max-width:768px){
+    .cars-container{
+        flex-direction: column;
+        align-items: center;
+    }
+    .car-card{
+        width: 95%;
+        max-width: 360px;
+        
+
+
+    }
+    .car-card img{
+        height: auto;
+    }
+    .car-info{
+        text-align: center;
+    }
+}

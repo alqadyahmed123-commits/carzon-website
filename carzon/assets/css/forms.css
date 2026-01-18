@@ -1,0 +1,62 @@
+/* الادخال*/
+form{
+    
+    background-color:#fff;
+    padding: 25px;
+    padding-bottom:10px;
+    border-radius:6px;
+    max-width:500px;
+    margin:0 auto;
+    
+    box-shadow:0 2px 8px rgba(22, 22, 22, 0.1);
+}
+.sell{
+    text-align: center;
+}
+.log{
+    
+    text-align: center;
+ 
+    font-size:50px;
+   
+}
+.con{
+    text-align:center;
+  
+    font-size:20px;
+}
+label{
+    display:block;
+    margin-bottom:5px;
+    font-weight: bold;
+}
+input ,select ,textarea{
+width: 100%;
+padding:10px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:4px;
+}
+textarea{
+    resize:vertical;
+}
+form button{
+    width:100%;
+    
+    
+}
+button{
+    margin-bottom:200px;
+  border-style: none;
+    padding: 8px 0;
+}
+.mai{
+    position:relative;
+}
+/* register*/
+.register ,a{
+ 
+    margin-bottom: 3px;
+text-decoration: none;
+  
+}
